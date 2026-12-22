@@ -25,6 +25,17 @@ I build production-quality backend systems and AI-powered applications — real 
 
 `FastAPI` · `LangGraph` · `LangChain` · `FAISS` · `PostgreSQL (async SQLAlchemy)` · `Groq (Llama 3.3 70B)` · `Docker` · `Neon`
 
+### Private Search — Privacy-Focused Metasearch Engine
+> Searches Tavily, Wikipedia and Stack Overflow on your behalf — providers see the question, never who asked
+
+[Code](https://github.com/topukumar538/private-search) · [Live Demo](https://private-search.onrender.com)
+
+- **~1,000 concurrent users at p95 under 2 s** — Locust load tests with simulated providers, all sources queried in parallel with per-source timeouts
+- **Redis cache served ~30% of searches** when queries repeated, plus a per-source circuit breaker that skips a failing provider instead of slowing every search
+- **No search queries or IP addresses logged** — visitors rate-limited by an HMAC-hashed IP kept only in memory; 224 Pytest tests, including checks that no identifying headers reach a provider, gate every deploy in GitHub Actions
+
+`FastAPI` · `Redis` · `Pydantic` · `Docker` · `GitHub Actions` · `Pytest` · `Locust` · `Render`
+
 ### ContentPlatform — Personalized Recommendation Engine
 > Production-style backend with a slot-based explore–exploit ranker
 
@@ -59,6 +70,7 @@ I build production-quality backend systems and AI-powered applications — real 
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 </p>
 
 **AI / ML**
@@ -73,8 +85,7 @@ I build production-quality backend systems and AI-powered applications — real 
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging_Face_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=postgresql&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white"/>
 </p>
 
 **Tools**
@@ -89,7 +100,7 @@ I build production-quality backend systems and AI-powered applications — real 
 ## 🎓 Education
 
 **Rajshahi University of Engineering & Technology (RUET)** — B.Sc. in Electrical & Computer Engineering
-Expected Oct 2028 · CGPA 3.51 / 4.00
+Expected Oct 2028
 Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Systems
 
 ---
@@ -105,9 +116,7 @@ Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database 
 ## 🎯 Currently
 
 - 📌 **400+ DSA problems solved** across LeetCode, GeeksforGeeks and Codeforces — arrays, trees, graphs, binary search, dynamic programming
-- ☁️ Working through AWS fundamentals
-- 🌱 Preparing for open-source contributions in the CNCF ecosystem (Prometheus, OpenTelemetry)
-- 💼 Open to **Summer 2027 Software Engineering internships**
+- 🌱 Getting started with open-source contributions to Kubeflow
 
 ---
 
